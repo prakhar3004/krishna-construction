@@ -1,3 +1,17 @@
+export type FinishTier = 'standard' | 'gold' | 'luxury' | 'ultra-luxury';
+
+export interface ConstructionPackage {
+  id: string;
+  tierKey: FinishTier;
+  name: string;
+  tier: string;
+  ratePerSqFt: number;
+  tagline: string;
+  popular?: boolean;
+  bestFor: string;
+  highlights: string[];
+}
+
 export interface EngineeringStandard {
   id: string;
   authority: string;
@@ -25,7 +39,8 @@ export interface CalculationResult {
   plotAreaSqFt: number;
   floors: number;
   totalBuiltUpSqFt: number;
-  finishTier: 'standard' | 'luxury' | 'ultra-luxury';
+  finishTier: FinishTier;
+  tierLabel: string;
   ratePerSqFt: number;
   totalCost: number;
   breakdown: {

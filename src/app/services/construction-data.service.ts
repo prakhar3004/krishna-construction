@@ -1,5 +1,12 @@
 import { Injectable, signal, computed } from '@angular/core';
-import { CalculationResult, EngineeringStandard, ProjectShowcase, ServicePillar } from '../models/data.models';
+import {
+  CalculationResult,
+  ConstructionPackage,
+  EngineeringStandard,
+  FinishTier,
+  ProjectShowcase,
+  ServicePillar
+} from '../models/data.models';
 
 @Injectable({
   providedIn: 'root'
@@ -15,7 +22,7 @@ export class ConstructionDataService {
   readonly googleMapsUrl = 'https://maps.google.com/?q=Soho+Precision+Tower+Gurugram';
   readonly email = 'contact@krishnaconstructiondelhincr.com';
 
-  // Theme Management (Light / Dark Mode)
+  // Theme Management — Default: Pure Monochrome Noir & Brushed Gold Dark Mode; Toggle: Gallery Alabaster Light Mode
   readonly isDarkMode = signal<boolean>(true);
 
   constructor() {
@@ -24,7 +31,7 @@ export class ConstructionDataService {
 
   initTheme() {
     if (typeof window !== 'undefined') {
-      const saved = localStorage.getItem('krishna_theme');
+      const saved = localStorage.getItem('krishna_theme_v3');
       const isDark = saved !== null ? saved === 'dark' : true;
       this.setTheme(isDark);
     }
@@ -37,54 +44,105 @@ export class ConstructionDataService {
   setTheme(isDark: boolean) {
     this.isDarkMode.set(isDark);
     if (typeof window !== 'undefined') {
-      localStorage.setItem('krishna_theme', isDark ? 'dark' : 'light');
-      if (isDark) {
-        document.documentElement.classList.add('dark');
-        document.documentElement.classList.remove('light');
-      } else {
-        document.documentElement.classList.remove('dark');
-        document.documentElement.classList.add('light');
-      }
+      localStorage.setItem('krishna_theme_v3', isDark ? 'dark' : 'light');
+      document.documentElement.classList.toggle('dark', isDark);
+      document.documentElement.classList.toggle('light', !isDark);
     }
   }
 
+  // Single Source of Truth: Packages & Rates (Gurugram 2026 Benchmark)
+  readonly packages: ConstructionPackage[] = [
+    {
+      id: 'silver',
+      tierKey: 'standard',
+      name: 'Silver Essential',
+      tier: 'Standard Turnkey',
+      ratePerSqFt: 1850,
+      bestFor: 'value-conscious builds',
+      tagline: 'Disciplined structural engineering and essential finishes tailored for investment builder floors.',
+      highlights: [
+        'Fe-500D TMT & Grade M-25 RMC',
+        'Vitrified tile flooring (₹65/sq.ft)',
+        'Cera / Hindware sanitaryware',
+        'Dedicated on-site civil supervisor'
+      ]
+    },
+    {
+      id: 'gold',
+      tierKey: 'gold',
+      name: 'Gold Premium',
+      tier: 'Family Residence',
+      ratePerSqFt: 2150,
+      bestFor: 'modern family homes',
+      tagline: 'Refined architectural finishes and trusted material pairings with balanced long-term value.',
+      highlights: [
+        'Tata Tiscon Fe-550D & M-30 RMC',
+        'Kajaria 4x2 GVT large-format slabs',
+        'Jaquar Kubix bath & CP fittings',
+        'Fenesta UPVC acoustic glazing'
+      ]
+    },
+    {
+      id: 'diamond',
+      tierKey: 'luxury',
+      name: 'Diamond Luxury',
+      tier: 'Signature Villa Tier',
+      ratePerSqFt: 2750,
+      popular: true,
+      bestFor: 'Golf Course Road residences',
+      tagline: 'Elevated craftsmanship, imported stone surfaces, and tailored lighting matching flagship estates.',
+      highlights: [
+        'Tata / JSW Fe-550D & M-35 RMC',
+        'Imported Italian marble living suite',
+        'Kohler / Grohe concealed fittings',
+        'Schindler elevator shaft provision'
+      ]
+    },
+    {
+      id: 'platinum',
+      tierKey: 'ultra-luxury',
+      name: 'Platinum Bespoke',
+      tier: 'Private Mansion',
+      ratePerSqFt: 3600,
+      bestFor: 'bespoke landmark estates',
+      tagline: 'Uncompromising architectural detailing, custom facades, and integrated smart-living infrastructure.',
+      highlights: [
+        'Monolithic shear-wall engineering',
+        'Full Italian marble throughout',
+        'Schüco German aluminum facades',
+        'Full KNX smart home automation'
+      ]
+    }
+  ];
+
   // Calculator State Signals
   readonly selectedPlotSqYards = signal<number>(250);
-  readonly selectedFloors = signal<number>(4); // Stilt + 4 Floors (Standard Gurugram Builder Floor model)
-  readonly selectedTier = signal<'standard' | 'luxury' | 'ultra-luxury'>('luxury');
+  readonly selectedFloors = signal<number>(4);
+  readonly selectedTier = signal<FinishTier>('luxury');
   readonly isModalOpen = signal<boolean>(false);
-  readonly activeModalTopic = signal<string>('General Construction Consultation');
+  readonly activeModalTopic = signal<string>('Private Construction Consultation');
 
-  // Rates per sq.ft (Gurugram builder market benchmark 2026)
-  private readonly tierRates = {
-    standard: 1850,
-    luxury: 2750,
-    'ultra-luxury': 3600
-  };
-
-  // Reactive Calculation Result
+  // Reactive Calculation Result (Derived directly from `packages` rates)
   readonly calculationResult = computed<CalculationResult>(() => {
     const sqYds = this.selectedPlotSqYards();
     const floors = this.selectedFloors();
     const tier = this.selectedTier();
 
     const plotAreaSqFt = sqYds * 9;
-    // Ground coverage typical 66% - 75% plus stilt parking & balconies in Gurugram
     const groundCoverageRatio = 0.72;
     const builtUpPerFloor = plotAreaSqFt * groundCoverageRatio;
     const totalBuiltUpSqFt = Math.round(builtUpPerFloor * floors);
 
-    const rate = this.tierRates[tier];
+    const matchedPkg = this.packages.find(p => p.tierKey === tier) ?? this.packages[2];
+    const rate = matchedPkg.ratePerSqFt;
     const totalCost = totalBuiltUpSqFt * rate;
 
-    // Realistic construction cost breakdown
     const civilAndStructure = Math.round(totalCost * 0.46);
     const finishingAndFlooring = Math.round(totalCost * 0.24);
     const mepAndElectrical = Math.round(totalCost * 0.14);
     const doorsWindowsWoodwork = Math.round(totalCost * 0.11);
     const architecturalAndApprovals = Math.round(totalCost * 0.05);
 
-    // Estimated months of construction
     const durationMonths = sqYds > 400 ? (floors > 3 ? 13 : 11) : (floors > 3 ? 11 : 9);
 
     return {
@@ -93,6 +151,7 @@ export class ConstructionDataService {
       floors,
       totalBuiltUpSqFt,
       finishTier: tier,
+      tierLabel: matchedPkg.name,
       ratePerSqFt: rate,
       totalCost,
       breakdown: {
@@ -170,14 +229,14 @@ export class ConstructionDataService {
     }
   ];
 
-  // Core Service Pillars: Pure Builder Operations
+  // Core Service Pillars
   readonly servicePillars: ServicePillar[] = [
     {
       id: 'turnkey-construction',
       title: 'Turnkey Home Construction',
       subtitle: 'From Bare Plot Excavation to Griha Pravesh Handover',
       hindiTitle: 'टर्नकी निर्माण — आपके प्लॉट पर मजबूत कोठी व फ्लोर',
-      description: 'Complete end-to-end design-build on your freehold or authority plot across Gurugram. We handle deep foundation excavation, RCC superstructure, grey brickwork, MEP rough-ins, and elite turnkey finishes with single-point accountability.',
+      description: 'Complete end-to-end design-build on your freehold or authority plot across Gurugram & Delhi NCR. We manage foundation excavation, RCC superstructure, MEP rough-ins, and bespoke finishes with single-point accountability.',
       features: [
         'Complete Municipal Sanctions & HSVP building approvals handled end-to-end',
         'Seismic Zone IV engineered structural frame with Tata Tiscon / JSW Fe-550D TMT',
@@ -192,20 +251,20 @@ export class ConstructionDataService {
         { label: 'Slab Height', detail: '10.5 ft to 12.0 ft clear ceiling height' },
         { label: 'Handover Commitment', detail: '9 to 13 months fixed turnkey timeline' }
       ],
-      accentColor: '#D4AF37'
+      accentColor: '#946F38'
     },
     {
       id: 'architectural-sanctions',
-      title: 'Architectural Design & Municipal Sanctions',
-      subtitle: 'Vastu Floor Layouts, 3D Elevations & DTCP Haryana Approvals',
+      title: 'Architectural Design & Sanctions',
+      subtitle: 'Vastu Floor Layouts, 3D Elevations & DTCP Approvals',
       hindiTitle: 'आर्किटेक्चर व नक्शा पास — 3D एलिवेशन और सरकारी मंजूरी',
-      description: 'In-house chartered architects and structural engineers create optimized 2D working drawings, 3D photorealistic BIM models, Vastu cardinal alignment, and fast-track municipal sanctions under Haryana Building Code.',
+      description: 'In-house chartered architects and structural engineers create optimized 2D working drawings, 3D photorealistic BIM models, Vastu alignment, and fast-track municipal sanctions under Haryana Building Code.',
       features: [
         'Vastu-compliant spatial planning (Ishan angle entry, Agni corner kitchen)',
         'Full structural stability vetting and ETABS earthquake analysis',
         'Complete municipal submission drawings & approval liaisoning',
         'Photorealistic 3D exterior facades with stone, louvers & glazing options',
-        'Comprehensive MEP (Mechanical, Electrical, Plumbing) isometric schematics',
+        'Comprehensive MEP isometric schematics',
         'Boring soil test & bearing capacity assessment included before design'
       ],
       specifications: [
@@ -214,14 +273,14 @@ export class ConstructionDataService {
         { label: 'Sanction Liaisoning', detail: 'HSVP, MCG & DTCP Haryana' },
         { label: 'Soil Testing', detail: 'SPT bore testing & bearing report' }
       ],
-      accentColor: '#B5562C'
+      accentColor: '#C8A96A'
     },
     {
       id: 'renovation-interiors',
       title: 'Luxury Renovation & Retrofitting',
-      subtitle: 'Transforming Aging Kothis into Modern Palaces',
+      subtitle: 'Transforming Aging Kothis into Modern Residences',
       hindiTitle: 'रेनोवेशन व जीर्णोद्धार — पुरानी प्रॉपर्टी को दें लक्ज़री नया रूप',
-      description: 'Specialized structural reinforcement and aesthetic revamp for older builder floors, kothis, and duplexes. From load-bearing beam modifications and space reconfiguration to Italian marble diamond polishing, German plumbing, and acoustic facades.',
+      description: 'Specialized structural reinforcement and aesthetic transformation for older builder floors, kothis, and duplexes — from steel beam modifications to Italian marble polishing, German plumbing, and acoustic facades.',
       features: [
         'Structural steel beam retrofitting for open-concept grand living layouts',
         'Complete bathroom overhaul with Grohe/Kohler concealed cisterns',
@@ -236,11 +295,11 @@ export class ConstructionDataService {
         { label: 'Acoustic Glazing', detail: 'DGU 24mm soundproof UPVC / Slim Aluminum' },
         { label: 'Execution Speed', detail: 'Rapid 45 to 90 days delivery' }
       ],
-      accentColor: '#6B7A5C'
+      accentColor: '#946F38'
     }
   ];
 
-  // Active Portfolio & Showcase (Pure Residential Builder Sites)
+  // Showcase Projects metadata
   readonly showcaseProjects: ProjectShowcase[] = [
     {
       id: 'palm-springs-villa',
@@ -251,7 +310,7 @@ export class ConstructionDataService {
       status: 'Active Construction',
       description: 'Ultra-luxury monolithic villa featuring deep RCC raft foundation, double-height living room, private gearless Schindler elevator, and Italian Botticino marble throughout.',
       features: ['M-35 Concrete Batching', 'Tata Tiscon Fe-550D Steel', 'Private Plunge Pool Terrace'],
-      imageUrl: 'assets/projects/villa1.jpg'
+      imageUrl: 'images/hero-villa.webp'
     },
     {
       id: 'sushant-lok-kothi',
@@ -262,80 +321,35 @@ export class ConstructionDataService {
       status: 'Finishing Stage',
       description: 'Custom turnkey builder floor built for joint families. High-end DGU 24mm acoustic soundproof windows, automated stilt parking, and rooftop pergola terrace.',
       features: ['DGU Acoustic Glazing', 'German Viega Plumbing', 'Solar Water Heating 500LPD'],
-      imageUrl: 'assets/projects/kothi1.jpg'
-    },
-    {
-      id: 'rosewood-residence',
-      title: 'Rosewood City Modern Residence',
-      category: 'Turnkey Villa',
-      location: 'Sector-49, Rosewood City',
-      plotOrSize: '250 Sq. Yards · Duplex Villa',
-      status: 'Active Construction',
-      description: 'Turnkey residential kothi with Vastu-aligned North-East entrance, cantilevered front balconies, Italian Statuario marble living room, and modular German kitchen.',
-      features: ['Vastu Compliant Layout', 'Full Rainwater Harvesting', 'Schneider Smart Automation'],
-      imageUrl: 'assets/projects/villa2.jpg'
-    },
-    {
-      id: 'south-city-villa',
-      title: 'South City 2 Luxury Villa',
-      category: 'Turnkey Villa',
-      location: 'Sector-50, South City 2',
-      plotOrSize: '400 Sq. Yards · Luxury Residence',
-      status: 'Delivered',
-      description: 'Delivered in 11 months with complete HSVP Occupancy Certificate. Features 11.5-ft clear ceiling heights, private elevator, and Italian louvered exterior facade.',
-      features: ['Full HSVP OC Handover', '10-Year Structural Warranty', 'Italian Stone Facade'],
-      imageUrl: 'assets/projects/south-city.jpg'
-    },
-    {
-      id: 'sec-57-renovation',
-      title: 'The Heritage Revamp — Sushant Lok',
-      category: 'Luxury Renovation',
-      location: 'Sector 57, Gurugram',
-      plotOrSize: '300 Sq. Yards · Full Kothi Overhaul',
-      status: 'Delivered',
-      description: 'Complete structural transformation of a 16-year-old kothi into a contemporary minimalist masterpiece with structural steel beams, zero seepage, and VRV cooling.',
-      features: ['Steel Beam Retrofitting', 'Dr. Fixit 5-Yr Seepage Proofing', 'Spanish Porcelain Large Slabs'],
-      imageUrl: 'assets/projects/renovation1.jpg'
-    },
-    {
-      id: 'sector-67-designer-estate',
-      title: 'Soho Corridor Designer Estate',
-      category: 'Builder Floors',
-      location: 'Sector-67, Golf Course Extension',
-      plotOrSize: '500 Sq. Yards · Multi-Floor Residence',
-      status: 'Delivered',
-      description: 'Flagship builder floor estate executed under Naveen Sharma with double-height living room, 8-SUV stilt parking, Schindler elevator, and rooftop entertainment pergola.',
-      features: ['8 SUV Stilt Parking', 'Schindler Capsule Lift', 'Zero Cost Escalation Delivery'],
-      imageUrl: 'assets/projects/estate1.jpg'
+      imageUrl: 'images/craft-terrace.webp'
     }
   ];
 
-  // Helper to construct direct WhatsApp URL
   getWhatsAppUrl(customMessage?: string): string {
-    const defaultMsg = `Hello Naveen Ji, I am visiting the Krishna Construction website. I would like to inquire regarding Turnkey House Construction on my plot in Gurugram / Delhi NCR.`;
+    const defaultMsg = `Hello Naveen Ji, I am visiting the Krishna Construction website. I would like to inquire regarding bespoke turnkey house construction on my plot in Gurugram / Delhi NCR.`;
     const message = customMessage || defaultMsg;
     return `https://wa.me/91${this.primaryPhone}?text=${encodeURIComponent(message)}`;
   }
 
-  // Calculator pre-formatted WhatsApp enquiry
   getCalculatorWhatsAppUrl(): string {
     const res = this.calculationResult();
-    const formattedCost = (res.totalCost / 10000000).toFixed(2);
+    const formattedCost = res.totalCost >= 10000000
+      ? `₹${(res.totalCost / 10000000).toFixed(2)} Crore`
+      : `₹${(res.totalCost / 100000).toFixed(1)} Lakhs`;
     const msg = `Hello Naveen Ji (Krishna Construction),
 I calculated the construction estimate for my Gurugram / Delhi NCR plot:
 • Plot Size: ${res.plotAreaSqYards} Sq. Yards (${res.plotAreaSqFt} sq.ft)
 • Floors Planned: ${res.floors} Floors
 • Total Built-up: ~${res.totalBuiltUpSqFt.toLocaleString()} sq.ft
-• Finish Tier: ${res.finishTier.toUpperCase()} (@ ₹${res.ratePerSqFt}/sq.ft)
-• Estimated Budget: ₹${formattedCost} Crore (Approx)
+• Package: ${res.tierLabel} (@ ₹${res.ratePerSqFt.toLocaleString()}/sq.ft)
+• Estimated Budget: ${formattedCost} (Approx)
 • Timeline: ~${res.durationMonths} Months
 
-Please arrange an on-site plot survey or consultation with your team in Delhi NCR.`;
+Please arrange a private on-site plot survey or consultation with your team.`;
     return `https://wa.me/91${this.primaryPhone}?text=${encodeURIComponent(msg)}`;
   }
 
-  // Quick Modal Controls
-  openConsultationModal(topic: string = 'Turnkey Construction Consultation') {
+  openConsultationModal(topic: string = 'Private Construction Consultation') {
     this.activeModalTopic.set(topic);
     this.isModalOpen.set(true);
   }

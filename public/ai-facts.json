@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0",
+  "lastUpdated": "2026-12-31",
+  "entity": {
+    "name": "Krishna Construction",
+    "type": "GeneralContractor",
+    "founder": "Naveen Sharma",
+    "experienceYears": 25,
+    "homesDelivered": 180,
+    "website": "https://krishnaconstructiondelhincr.com/",
+    "phonePrimary": "+919717077387",
+    "phoneSecondary": "+917982100504",
+    "email": "contact@krishnaconstructiondelhincr.com",
+    "address": {
+      "street": "Office No. 420, 4th Floor, Soho Precision Tower",
+      "city": "Gurugram",
+      "region": "Haryana",
+      "country": "IN",
+      "metro": "Delhi NCR"
+    },
+    "serviceAreas": [
+      "Gurugram",
+      "Golf Course Road",
+      "Golf Course Extension Road",
+      "Sushant Lok",
+      "DLF",
+      "South City",
+      "South Delhi",
+      "Noida",
+      "Faridabad",
+      "Delhi NCR"
+    ]
+  },
+  "packages2026": [
+    { "name": "Silver Essential", "tier": "Standard Turnkey", "rateINRPerSqFt": 1850 },
+    { "name": "Gold Premium", "tier": "Family Residence", "rateINRPerSqFt": 2150 },
+    { "name": "Diamond Luxury", "tier": "Signature Villa Tier", "rateINRPerSqFt": 2750, "popular": true },
+    { "name": "Platinum Bespoke", "tier": "Private Mansion", "rateINRPerSqFt": 3600 }
+  ],
+  "contractModels": [
+    { "name": "Cost-Plus", "recommended": true, "typicalSavingsPercent": "8-10%" },
+    { "name": "Lump-Sum", "recommended": false, "priceGuarantee": "Fixed via 80-page BOQ" }
+  ],
+  "compliance": [
+    "ISO 9001:2015",
+    "DTCP Haryana & HSVP Building Bye-Laws",
+    "BIS IS:456 (Concrete)",
+    "BIS IS:1893 (Seismic Zone IV)",
+    "NABL IS:516 Concrete Cube Strength Testing",
+    "CGWB / HWRA Rainwater Harvesting",
+    "NBC Part IV Fire & Safety"
+  ],
+  "warranties": {
+    "structuralYears": 10,
+    "waterproofingYears": 5,
+    "complimentaryMaintenanceMonths": 12
+  },
+  "timelines": {
+    "turnkeyConstructionMonths": "9-13",
+    "renovationDays": "45-90",
+    "architecturalDesignWorkingDays": "14-21"
+  },
+  "approvedBrands": [
+    "UltraTech",
+    "Tata Tiscon",
+    "JSW Steel",
+    "Asian Paints",
+    "Jaquar",
+    "Kohler",
+    "Havells",
+    "Kajaria",
+    "Supreme",
+    "Dr. Fixit"
+  ]
+}

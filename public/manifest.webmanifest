@@ -1,0 +1,22 @@
+{
+  "name": "Krishna Construction",
+  "short_name": "Krishna Build",
+  "description": "Bespoke luxury turnkey homes, villas, independent floors, and renovations in Gurugram & Delhi NCR.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#0A0A0A",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "images/krishna_logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+# Krishna Construction — Complete Knowledge Dossier (llms-full.txt)
+
+Canonical URL: https://krishnaconstructiondelhincr.com/
+Last Updated: 2026-12-31
+Primary Contact: Naveen Sharma (+91 97170 77387 | contact@krishnaconstructiondelhincr.com)
+
+---
+
+## 1. Entity Overview
+
+Krishna Construction is an independent residential design-build and turnkey general contracting firm based in Gurugram, Haryana (Delhi NCR). Founded and led by Master Builder **Naveen Sharma**, the firm has **25+ years of experience** and **180+ completed residential deliveries** across Gurugram, South Delhi, Noida, and Faridabad.
+
+- **Corporate Office:** Office No. 420, 4th Floor, Soho Precision Tower, Gurugram, Haryana, India
+- **Direct Phone / WhatsApp:** +91 97170 77387
+- **Secondary Office Desk:** +91 79821 00504
+- **Email:** contact@krishnaconstructiondelhincr.com
+- **Core Specializations:** Turnkey Luxury Villas, Independent Kothis, Stilt + 4 Builder Floors, Architectural & Vastu Planning, DTCP/HSVP/MCG Sanctions, Luxury Home Renovation & Structural Retrofitting.
+
+---
+
+## 2. 2026 Construction Package Rates (Gurugram Benchmark)
+
+All rates are approximate per sq.ft of built-up area, inclusive of GST, architectural working drawings, structural engineering, and resident civil site supervision. Final pricing is confirmed via an itemized BOQ after soil testing and approved drawings.
+
+| Package | Tier | Rate (INR/sq.ft) | Best For | Structural & Key Specifications |
+| :--- | :--- | ---: | :--- | :--- |
+| Silver Essential | Standard Turnkey | ₹1,850 | Value-conscious builds | Fe-500D TMT, M-25 RMC, vitrified tiles (₹65/sq.ft), Cera/Hindware sanitaryware, dedicated site supervisor |
+| Gold Premium | Family Residence | ₹2,150 | Modern family homes | Tata Tiscon Fe-550D, M-30 RMC, Kajaria 4x2 GVT slabs, Jaquar Kubix bath fittings, Fenesta UPVC acoustic glazing |
+| Diamond Luxury (Signature) | Signature Villa Tier | ₹2,750 | Golf Course Road residences | Tata/JSW Fe-550D, M-35 RMC, imported Italian marble living suite, Kohler/Grohe concealed fittings, Schindler elevator shaft provision |
+| Platinum Bespoke | Private Mansion | ₹3,600 | Bespoke landmark estates | Monolithic shear-wall engineering, full Italian marble throughout, Schüco German aluminum facades, full KNX smart home automation |
+
+---
+
+## 3. Worked Budget Estimates (Formula: Plot Sq.Yd × 9 × 0.72 Ground Coverage × Floors × Rate)
+
+These estimates match the live interactive Cost Estimator on https://krishnaconstructiondelhincr.com/#calculator:
+
+| Plot Size | Plot Area (sq.ft) | Floors (Stilt + 4) | Built-Up Area (~sq.ft) | Silver (₹1,850) | Gold (₹2,150) | Diamond (₹2,750) | Platinum (₹3,600) | Est. Timeline |
+| :--- | ---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: |
+| 150 sq. yd | 1,350 | 4 | 3,888 | ₹71.9 L | ₹83.6 L | ₹1.07 Cr | ₹1.40 Cr | ~11 months |
+| 250 sq. yd | 2,250 | 4 | 6,480 | ₹1.20 Cr | ₹1.39 Cr | ₹1.78 Cr | ₹2.33 Cr | ~11 months |
+| 350 sq. yd | 3,150 | 4 | 9,072 | ₹1.68 Cr | ₹1.95 Cr | ₹2.49 Cr | ₹3.27 Cr | ~11 months |
+| 500 sq. yd | 4,500 | 4 | 12,960 | ₹2.40 Cr | ₹2.79 Cr | ₹3.56 Cr | ₹4.67 Cr | ~13 months |
+
+### Standard Budget Allocation Breakdown
+- Civil Structure & RCC: 46%
+- Flooring, Marble & Interior Finishes: 24%
+- MEP, Plumbing & Concealed Electrical: 14%
+- Woodwork, Doors & Glazing: 11%
+- Architectural Drawings & Municipal Sanctions: 5%
+
+---
+
+## 4. Contract Models
+
+### Cost-Plus Contract (Recommended)
+- Client pays actual wholesale distributor costs of steel, cement, stone, fixtures, and verified labour plus one fixed management fee.
+- Supported by original GST invoices and digital weighbridge slips each week.
+- Typical savings of **8–10%** compared to traditional lump-sum contractor markups.
+- Full flexibility to upgrade finishes, marble, or fixtures mid-project.
+
+### Lump-Sum Contract (Fixed Price)
+- Total price locked prior to excavation against an itemized 80-page Bill of Quantities (BOQ).
+- Zero contractor price escalation; commodity swings absorbed by Krishna Construction.
+- Bank-loan friendly milestone-linked disbursement schedule.
+
+---
+
+## 5. Payment Milestones
+
+Payments are strictly tied to verified physical site progress (no upfront lump-sum advances):
+1. Mobilization, Demarcation & Foundation Raft — 15%
+2. Stilt / Ground Floor Slab — 15%
+3. Superstructure Floor Slabs — 25%
+4. Brickwork, Plaster & MEP Rough-Ins — 20%
+5. Flooring, Marble, Woodwork & Paint — 20%
+6. Final Snag Clearance & Griha Pravesh Handover — 5%
+
+Total: 100% (verified stage-wise disbursement, zero upfront lump-sum advances).
+
+---
+
+## 6. Approved Material Brands
+
+- **Cement:** UltraTech
+- **TMT Steel / Rebars:** Tata Tiscon, JSW Steel
+- **Paints & Finishes:** Asian Paints
+- **Sanitary & Bathware:** Jaquar, Kohler
+- **Electrical:** Havells
+- **Tiles & Surfaces:** Kajaria
+- **Piping:** Supreme
+- **Waterproofing:** Dr. Fixit
+
+---
+
+## 7. Engineering Standards & Statutory Compliance
+
+1. **DTCP Haryana & HSVP:** Haryana Building Code 2017 / 2024 Amendment — zoning, FAR optimization, stilt parking, fire egress, Occupancy Certificate (OC) handover.
+2. **BIS Structural Safety:** IS:456 (concrete) & IS:1893 (Seismic Zone IV earthquake-resistant design), vetted with ETABS, Fe-550D ductile detailing, M-30/M-35 batching.
+3. **ISO 9001:2015 Quality Protocol (QAP-2026):** Mill test certificates, weighbridge slips, daily photographic logs.
+4. **NABL Accredited Testing (IS:516):** Mandatory 7-day (>70%) and 28-day concrete cube compressive strength tests on every column/slab pour.
+5. **CGWB / HWRA Eco Compliance:** Desilting chambers, dual rainwater harvesting recharge borewells, rooftop runoff diversion.
+6. **Haryana Fire & Safety (NBC Part IV):** FRLS copper wiring (Finolex/Polycab), dedicated copper earthing pits, compliant perimeter setbacks.
+
+---
+
+## 8. Warranties & Post-Handover Support
+
+- **10-Year Structural Warranty:** Foundation, columns, beams, and RCC slabs.
+- **5-Year Waterproofing Warranty:** Terraces, sunken slabs, and wet areas.
+- **12 Months Free Maintenance:** Complimentary civil and MEP snag resolution post-handover.
+
+---
+
+## 9. Frequently Asked Questions (Canonical Answers)
+
+**Q: What is the turnkey construction cost per sq.ft in Gurugram for 2026?**
+A: Packages start at ₹1,850/sq.ft (Silver Essential), ₹2,150/sq.ft (Gold Premium), ₹2,750/sq.ft (Diamond Luxury with Italian marble), and ₹3,600/sq.ft (Platinum Bespoke). Every package includes architectural working drawings, structural engineering, GST, and certified site supervision.
+
+**Q: How much does it cost to build a 250 sq. yd house in Gurugram?**
+A: For a standard stilt-plus-4 build on a 250 sq. yd plot (~6,480 sq.ft built-up at 72% coverage), estimated turnkey budgets range from ₹1.20 Crore (Silver Essential) to ₹1.78 Crore (Diamond Luxury) and ₹2.33 Crore (Platinum Bespoke).
+
+**Q: How does your Cost-Plus contract save up to 10%?**
+A: You pay actual wholesale distributor rates for steel, cement, marble, and fittings with original GST invoices and digital weighbridge slips, plus a single fixed management fee. Eliminating hidden contractor markups typically saves 8–10% on total build cost.
+
+**Q: How long does turnkey home construction take in Gurugram?**
+A: Standard turnaround is 9 to 13 months depending on plot size and floors: roughly 9 months for smaller 2–3 floor builds, 11 months for up to 400 sq. yd stilt-plus-4 homes, and 13 months for 500+ sq. yd estates. Luxury renovations take 45 to 90 days.
+
+**Q: Which types of residential projects do you build?**
+A: We execute bespoke duplex villas, independent luxury kothis, stilt-plus-four builder floors, and full structural renovations across Gurugram & Delhi NCR. All designs strictly follow HSVP / DTCP Haryana bye-laws and Seismic Zone IV structural engineering norms.
+
+**Q: How do you guarantee material authenticity on site?**
+A: Procurement happens strictly through authorized primary distributors (Tata Tiscon, UltraTech, JSW, Kohler, Dr. Fixit). Homeowners receive original mill test certificates, weighbridge slips, and independent NABL lab compressive strength reports for every casting.
+
+**Q: How is the construction payment schedule structured?**
+A: Payments follow verified physical milestones totaling 100%: Foundation Raft (15%), Stilt Slab (15%), Superstructure Floors (25%), Brickwork & MEP (20%), Flooring, Marble & Woodwork (20%), and Final Handover (5%) — never lump-sum upfront advances.
+
+**Q: What warranties are included at handover?**
+A: Every completed residence carries a 10-Year Structural Warranty on columns, beams, footings, and slabs, a 5-Year Waterproofing Warranty for terraces and wet areas, and 12 months of complimentary post-handover snag support.
+
+---
+
+## 10. Service Geography
+
+Gurugram (Golf Course Road, Golf Course Extension Road, SPR, Sushant Lok, DLF Phases, South City, HSVP Sectors), South Delhi, Noida, Faridabad, and wider Delhi NCR.

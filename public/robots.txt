@@ -1,0 +1,48 @@
+# Krishna Construction — Search, Answer & Generative Engine Crawl Policy
+User-agent: *
+Allow: /
+
+# Major Search Engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Generative & Answer Engine Crawlers (OpenAI, Perplexity, Anthropic, Google AI, Apple, Meta)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+# Sitemap & AI Knowledge Index
+Sitemap: https://krishnaconstructiondelhincr.com/sitemap.xml
+# LLMs.txt: https://krishnaconstructiondelhincr.com/llms.txt

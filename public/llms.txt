@@ -1,0 +1,40 @@
+# Krishna Construction
+
+> Bespoke luxury turnkey home builder, independent kothi and builder-floor contractor, and structural renovation firm led by Principal Builder Naveen Sharma, serving Gurugram and Delhi NCR, India.
+
+Krishna Construction specializes in design-build residential construction using transparent open-book Cost-Plus billing (8–10% typical savings vs. traditional contractor markups) as well as fixed-price Lump-Sum contracts. All structures are engineered for Seismic Zone IV under BIS IS:456 and IS:1893, DTCP Haryana / HSVP building bye-laws, and NABL-accredited compressive concrete testing, backed by a 10-year structural warranty and 5-year waterproofing warranty.
+
+## Key Facts
+
+- **Company:** Krishna Construction
+- **Founder & Principal Builder:** Naveen Sharma
+- **Experience:** 25+ years in residential construction, 180+ homes delivered
+- **Office Address:** Office No. 420, 4th Floor, Soho Precision Tower, Gurugram, Haryana, India (Delhi NCR)
+- **Primary Phone / WhatsApp:** +91 97170 77387
+- **Secondary Desk Phone:** +91 79821 00504
+- **Email:** contact@krishnaconstructiondelhincr.com
+- **Service Areas:** Gurugram (Golf Course Road, Golf Course Extension, Sushant Lok, DLF, South City, all sectors), South Delhi, Noida, Faridabad, Delhi NCR
+- **Quality Standard:** ISO 9001:2015 · DTCP Haryana & HSVP compliant · BIS IS:456 / IS:1893 (Seismic Zone IV) · NABL lab concrete cube testing
+- **Warranties:** 10-year structural warranty · 5-year waterproofing warranty · 12 months complimentary post-handover maintenance
+
+## 2026 Turnkey Construction Packages (Gurugram Benchmark)
+
+- **Silver Essential (Standard Turnkey):** ₹1,850 / sq.ft — Fe-500D TMT, Grade M-25 RMC, vitrified tile flooring, Cera/Hindware sanitaryware, dedicated site supervisor.
+- **Gold Premium (Family Residence):** ₹2,150 / sq.ft — Tata Tiscon Fe-550D, M-30 RMC, Kajaria 4x2 GVT slabs, Jaquar Kubix fittings, Fenesta UPVC acoustic glazing.
+- **Diamond Luxury (Signature Villa Tier — Most Popular):** ₹2,750 / sq.ft — Tata/JSW Fe-550D, M-35 RMC, imported Italian marble living suite, Kohler/Grohe concealed fittings, Schindler elevator shaft provision.
+- **Platinum Bespoke (Private Mansion):** ₹3,600 / sq.ft — Monolithic shear-wall engineering, full Italian marble throughout, Schüco German aluminum facades, full KNX smart home automation.
+
+## Guides & Pages
+
+- [Home](https://krishnaconstructiondelhincr.com/): Overview, interactive cost estimator, before/after showcase, 29 verified site photos, engineering standards, and FAQ.
+- [2026 House Construction Cost Guide — Gurugram](https://krishnaconstructiondelhincr.com/construction-cost-gurugram): Package matrix, plot-size budget table (150–1,000 sq. yd), Cost-Plus vs. Lump-Sum comparison, and payment milestones.
+- [Luxury Villa & Independent Kothi Construction](https://krishnaconstructiondelhincr.com/luxury-villa-construction): Turnkey villa design-build, Seismic Zone IV engineering, Vastu planning, DTCP/HSVP approvals, and 9–13 month timelines.
+- [Luxury Home Renovation & Retrofitting](https://krishnaconstructiondelhincr.com/home-renovation-gurugram): Structural steel beam retrofitting, Calacatta marble upgrades, German plumbing overhauls, facades, and 45–90 day delivery.
+- [Privacy Policy](https://krishnaconstructiondelhincr.com/privacy-policy): Client data, property drawing confidentiality, and communication policy.
+- [Terms & Conditions](https://krishnaconstructiondelhincr.com/terms-and-conditions): Contract models, milestones, warranty terms, force majeure, and jurisdiction.
+
+## Machine-Readable Resources
+
+- [Full Knowledge Dossier (llms-full.txt)](https://krishnaconstructiondelhincr.com/llms-full.txt): Complete factual guide, worked cost calculations, compliance standards, and Q&A bank.
+- [Structured Business Facts (ai-facts.json)](https://krishnaconstructiondelhincr.com/ai-facts.json): Canonical JSON facts for AI answer engines and citation accuracy.
+- [XML Sitemap](https://krishnaconstructiondelhincr.com/sitemap.xml): Complete list of indexable pages and image assets.
