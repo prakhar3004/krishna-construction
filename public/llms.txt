@@ -26,15 +26,15 @@ Krishna Construction specializes in design-build residential construction using 
 
 ## Guides & Pages
 
-- [Home](https://krishnaconstructiondelhincr.com/): Overview, interactive cost estimator, before/after showcase, 29 verified site photos, engineering standards, and FAQ.
-- [2026 House Construction Cost Guide — Gurugram](https://krishnaconstructiondelhincr.com/construction-cost-gurugram): Package matrix, plot-size budget table (150–1,000 sq. yd), Cost-Plus vs. Lump-Sum comparison, and payment milestones.
-- [Luxury Villa & Independent Kothi Construction](https://krishnaconstructiondelhincr.com/luxury-villa-construction): Turnkey villa design-build, Seismic Zone IV engineering, Vastu planning, DTCP/HSVP approvals, and 9–13 month timelines.
-- [Luxury Home Renovation & Retrofitting](https://krishnaconstructiondelhincr.com/home-renovation-gurugram): Structural steel beam retrofitting, Calacatta marble upgrades, German plumbing overhauls, facades, and 45–90 day delivery.
-- [Privacy Policy](https://krishnaconstructiondelhincr.com/privacy-policy): Client data, property drawing confidentiality, and communication policy.
-- [Terms & Conditions](https://krishnaconstructiondelhincr.com/terms-and-conditions): Contract models, milestones, warranty terms, force majeure, and jurisdiction.
+- [Home](https://www.krishnaaconstruction.com/): Overview, interactive cost estimator, before/after showcase, 29 verified site photos, engineering standards, and FAQ.
+- [2026 House Construction Cost Guide — Gurugram](https://www.krishnaaconstruction.com/construction-cost-gurugram): Package matrix, plot-size budget table (150–1,000 sq. yd), Cost-Plus vs. Lump-Sum comparison, and payment milestones.
+- [Luxury Villa & Independent Kothi Construction](https://www.krishnaaconstruction.com/luxury-villa-construction): Turnkey villa design-build, Seismic Zone IV engineering, Vastu planning, DTCP/HSVP approvals, and 9–13 month timelines.
+- [Luxury Home Renovation & Retrofitting](https://www.krishnaaconstruction.com/home-renovation-gurugram): Structural steel beam retrofitting, Calacatta marble upgrades, German plumbing overhauls, facades, and 45–90 day delivery.
+- [Privacy Policy](https://www.krishnaaconstruction.com/privacy-policy): Client data, property drawing confidentiality, and communication policy.
+- [Terms & Conditions](https://www.krishnaaconstruction.com/terms-and-conditions): Contract models, milestones, warranty terms, force majeure, and jurisdiction.
 
 ## Machine-Readable Resources
 
-- [Full Knowledge Dossier (llms-full.txt)](https://krishnaconstructiondelhincr.com/llms-full.txt): Complete factual guide, worked cost calculations, compliance standards, and Q&A bank.
-- [Structured Business Facts (ai-facts.json)](https://krishnaconstructiondelhincr.com/ai-facts.json): Canonical JSON facts for AI answer engines and citation accuracy.
-- [XML Sitemap](https://krishnaconstructiondelhincr.com/sitemap.xml): Complete list of indexable pages and image assets.
+- [Full Knowledge Dossier (llms-full.txt)](https://www.krishnaaconstruction.com/llms-full.txt): Complete factual guide, worked cost calculations, compliance standards, and Q&A bank.
+- [Structured Business Facts (ai-facts.json)](https://www.krishnaaconstruction.com/ai-facts.json): Canonical JSON facts for AI answer engines and citation accuracy.
+- [XML Sitemap](https://www.krishnaaconstruction.com/sitemap.xml): Complete list of indexable pages and image assets.

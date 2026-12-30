@@ -44,5 +44,5 @@ User-agent: cohere-ai
 Allow: /
 
 # Sitemap & AI Knowledge Index
-Sitemap: https://krishnaconstructiondelhincr.com/sitemap.xml
-# LLMs.txt: https://krishnaconstructiondelhincr.com/llms.txt
+Sitemap: https://www.krishnaaconstruction.com/sitemap.xml
+# LLMs.txt: https://www.krishnaaconstruction.com/llms.txt

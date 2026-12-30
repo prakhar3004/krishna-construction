@@ -1,6 +1,6 @@
 # Krishna Construction — Complete Knowledge Dossier (llms-full.txt)
 
-Canonical URL: https://krishnaconstructiondelhincr.com/
+Canonical URL: https://www.krishnaaconstruction.com/
 Last Updated: 2026-12-31
 Primary Contact: Naveen Sharma (+91 97170 77387 | contact@krishnaconstructiondelhincr.com)
 
@@ -33,7 +33,7 @@ All rates are approximate per sq.ft of built-up area, inclusive of GST, architec
 
 ## 3. Worked Budget Estimates (Formula: Plot Sq.Yd × 9 × 0.72 Ground Coverage × Floors × Rate)
 
-These estimates match the live interactive Cost Estimator on https://krishnaconstructiondelhincr.com/#calculator:
+These estimates match the live interactive Cost Estimator on https://www.krishnaaconstruction.com/#calculator:
 
 | Plot Size | Plot Area (sq.ft) | Floors (Stilt + 4) | Built-Up Area (~sq.ft) | Silver (₹1,850) | Gold (₹2,150) | Diamond (₹2,750) | Platinum (₹3,600) | Est. Timeline |
 | :--- | ---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: |

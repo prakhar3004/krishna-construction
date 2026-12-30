@@ -17,7 +17,7 @@ export class SeoService {
   private readonly meta = inject(Meta);
   private readonly doc = inject(DOCUMENT);
 
-  readonly siteOrigin = 'https://krishnaconstructiondelhincr.com';
+  readonly siteOrigin = 'https://www.krishnaaconstruction.com';
 
   update(config: RouteSeoMeta): void {
     const cleanPath = config.path.startsWith('/') ? config.path : `/${config.path}`;
